@@ -1,0 +1,8 @@
+# Daten / data – never commit your messages or uploads
+drop/drop-data/
+drop-data/
+
+# local overrides
+.user.ini
+*.zip
+.DS_Store
